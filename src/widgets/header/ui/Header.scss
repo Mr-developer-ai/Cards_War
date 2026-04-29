@@ -1,0 +1,22 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+    &_nav {
+        display: flex;
+        gap: 20px;
+    }
+
+    &_btn {
+        padding: 10px 20px;
+        border-radius: 10px;
+        background: #FBCE2E;
+        border: 1.8px solid black;
+        cursor: pointer;
+        font-weight: 700;
+        
+    }
+
+}
